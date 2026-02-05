@@ -7,18 +7,7 @@
  */
 
 #pragma once
-#include <cstddef>
-namespace pybind11 {
-class array;
-}
-namespace py = pybind11;
 
-namespace arcticdb {
-class SegmentInMemory;
-}
-
-namespace arcticdb::detail {
-
-py::array array_at(const SegmentInMemory& frame, size_t col_pos);
-
-} // namespace arcticdb::detail
+// This header is deprecated. Use column_utils_python.hpp for Python-specific utilities
+// or column_utils_core.hpp for pure C++ utilities.
+#include <arcticdb/column_store/column_utils_python.hpp>

@@ -216,6 +216,9 @@ set(arcticdb_srcs
         column_store/column.hpp
         column_store/column_algorithms.hpp
         column_store/column_utils.hpp
+        column_store/column_utils_python.hpp
+        column_store/column_python_adapters.hpp
+        column_store/buffer_protocol_python_adapters.hpp
         column_store/key_segment.hpp
         column_store/memory_segment.hpp
         column_store/memory_segment_impl.hpp
@@ -335,6 +338,7 @@ set(arcticdb_srcs
         storage/s3/s3_client_interface.hpp
         storage/s3/s3_storage_tool.hpp
         storage/s3/s3_settings.hpp
+        storage/mock/s3_mock_client.hpp
         storage/python_bindings_common.hpp
         storage/storage_factory.hpp
         storage/storage_options.hpp
@@ -450,6 +454,9 @@ set(arcticdb_srcs
         column_store/column.cpp
         column_store/column_data.cpp
         column_store/column_utils.cpp
+        column_store/column_utils_python.cpp
+        column_store/column_python_adapters.cpp
+        column_store/buffer_protocol_python_adapters.cpp
         column_store/column_data_random_accessor.cpp
         column_store/key_segment.cpp
         column_store/memory_segment.cpp
